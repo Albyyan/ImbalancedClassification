@@ -1,4 +1,0 @@
-Traceback (most recent call last):
-  File "/mnt/c/Users/Albert Yan/Projects/comp9417_replication/03_resampling.py", line 6, in <module>
-    import numpy as np, pandas as pd
-ModuleNotFoundError: No module named 'numpy'

@@ -1,4 +1,0 @@
-Traceback (most recent call last):
-  File "/mnt/c/Users/Albert Yan/Projects/comp9417_replication/02_model_benchmark.py", line 3, in <module>
-    import sys, numpy as np, pandas as pd
-ModuleNotFoundError: No module named 'numpy'
