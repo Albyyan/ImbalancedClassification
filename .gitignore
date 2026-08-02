@@ -1,0 +1,46 @@
+# ---- Data -------------------------------------------------------------------
+# X_train.csv alone is 24 MB; GitHub warns past 50 MB and rejects past 100 MB.
+*.csv
+*.tsv
+*.parquet
+data/
+
+# Keep the small ground-truth labels tracked so the repo is reproducible
+# without a separate data handoff (~24 KB total). Delete these two lines if
+# your course forbids committing any supplied data.
+!data/y_train.csv
+!data/y_test_2_reduced.csv
+
+# ---- Environments -----------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+*.egg-info/
+pip-wheel-metadata/
+
+# ---- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- Generated results ------------------------------------------------------
+# Tables are covered by *.csv above. Figures and logs are small and worth
+# tracking as a record of each run — comment these back in to exclude them.
+# outputs/*.png
+# outputs/log_*.txt
+
+# ---- Editors / OS -----------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
